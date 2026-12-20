@@ -1,0 +1,10 @@
+UniProt Position,PDB Position,Human AA,Mouse AA,Minimum Distance (Angstrom),Residue Atom,Heme Atom
+12,11,I,V,7.54,N,CAB
+13,12,M,Q,7.1,C,CAB
+16,15,S,A,5.9,N,CAB
+45,44,P,A,7.64,N,O1A
+47,46,Y,F,3.31,OH,CMD
+51,50,A,D,6.11,N,O2D
+59,58,I,T,8.35,C,O2A
+84,83,V,A,6.91,N,CMC
+90,89,E,G,11.68,O,CBB

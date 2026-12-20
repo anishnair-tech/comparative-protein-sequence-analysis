@@ -1,0 +1,10 @@
+UniProt_Position,PDB_Position,Human_AA,Mouse_AA,Minimum_Heme_Distance_Angstrom
+12,11,I,V,7.54
+13,12,M,Q,7.10
+16,15,S,A,5.90
+45,44,P,A,7.64
+47,46,Y,F,3.31
+51,50,A,D,6.11
+59,58,I,T,8.35
+84,83,V,A,6.91
+90,89,E,G,11.68

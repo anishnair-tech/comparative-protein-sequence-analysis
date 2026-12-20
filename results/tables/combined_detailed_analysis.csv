@@ -1,0 +1,10 @@
+UniProt_Position,PDB_Position,Human_AA,Mouse_AA,Minimum_Heme_Distance_Angstrom,Human_Property,Mouse_Property,Human_Charge,Mouse_Charge,Polarity_Retained,Charge_Retained
+12,11,I,V,7.54,Nonpolar,Nonpolar,Neutral,Neutral,True,True
+13,12,M,Q,7.10,Nonpolar,Polar,Neutral,Neutral,False,True
+16,15,S,A,5.90,Polar,Nonpolar,Neutral,Neutral,False,True
+45,44,P,A,7.64,Nonpolar,Nonpolar,Neutral,Neutral,True,True
+47,46,Y,F,3.31,Polar,Nonpolar,Neutral,Neutral,False,True
+51,50,A,D,6.11,Nonpolar,Polar,Neutral,Negative,False,False
+59,58,I,T,8.35,Nonpolar,Polar,Neutral,Neutral,False,True
+84,83,V,A,6.91,Nonpolar,Nonpolar,Neutral,Neutral,True,True
+90,89,E,G,11.68,Polar,Nonpolar,Negative,Neutral,False,False

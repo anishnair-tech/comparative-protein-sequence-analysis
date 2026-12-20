@@ -1,0 +1,10 @@
+Position,Human AA,Mouse AA,Human Property,Mouse Property,Human Charge,Mouse Charge,Polarity Retained,Charge Retained
+12,I,V,Nonpolar,Nonpolar,Neutral,Neutral,True,True
+13,M,Q,Nonpolar,Polar,Neutral,Neutral,False,True
+16,S,A,Polar,Nonpolar,Neutral,Neutral,False,True
+45,P,A,Nonpolar,Nonpolar,Neutral,Neutral,True,True
+47,Y,F,Polar,Nonpolar,Neutral,Neutral,False,True
+51,A,D,Nonpolar,Polar,Neutral,Negative,False,False
+59,I,T,Nonpolar,Polar,Neutral,Neutral,False,True
+84,V,A,Nonpolar,Nonpolar,Neutral,Neutral,True,True
+90,E,G,Polar,Nonpolar,Negative,Neutral,False,False
